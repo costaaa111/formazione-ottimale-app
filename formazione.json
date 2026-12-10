@@ -1,11 +1,11 @@
 {
   "stagione": "2026/27",
   "giornata": 15,
-  "generato_il": "2026-12-09T14:38:20+00:00",
+  "generato_il": "2026-12-10T23:56:21+00:00",
   "coincidono": false,
   "migliore_assoluto": {
-    "modulo": "3-4-3",
-    "punteggio_atteso": 62.79,
+    "modulo": "3-5-2",
+    "punteggio_atteso": 59.07,
     "reparti": [
       {
         "ruolo": "P",
@@ -26,20 +26,20 @@
         "ruolo": "D",
         "titolari": [
           {
-            "nome": "Dimarco",
+            "nome": "Spence",
             "ruolo": "D",
-            "score_finale": 6.31,
-            "fantamedia": 6.6,
+            "score_finale": 5.77,
+            "fantamedia": 6.0,
             "prob_titolarita": 0.9,
             "avversario": "Torino",
             "casa_trasferta": "casa",
             "flag": null
           },
           {
-            "nome": "De Winter",
+            "nome": "Pavlovic",
             "ruolo": "D",
-            "score_finale": 5.5,
-            "fantamedia": 6.0,
+            "score_finale": 5.66,
+            "fantamedia": 6.2,
             "prob_titolarita": 0.9,
             "avversario": "Napoli",
             "casa_trasferta": "trasferta",
@@ -61,15 +61,311 @@
         "ruolo": "C",
         "titolari": [
           {
-            "nome": "Zielinski",
+            "nome": "Taylor K.",
             "ruolo": "C",
-            "score_finale": 6.52,
-            "fantamedia": 6.71,
+            "score_finale": 5.98,
+            "fantamedia": 7.26,
+            "prob_titolarita": 0.9,
+            "avversario": "Roma",
+            "casa_trasferta": "casa",
+            "flag": null
+          },
+          {
+            "nome": "McTominay",
+            "ruolo": "C",
+            "score_finale": 5.34,
+            "fantamedia": 6.37,
+            "prob_titolarita": 0.9,
+            "avversario": "Milan",
+            "casa_trasferta": "casa",
+            "flag": null
+          },
+          {
+            "nome": "McKennie",
+            "ruolo": "C",
+            "score_finale": 5.17,
+            "fantamedia": 6.22,
+            "prob_titolarita": 0.9,
+            "avversario": "Monza",
+            "casa_trasferta": "casa",
+            "flag": null
+          },
+          {
+            "nome": "Thorstvedt",
+            "ruolo": "C",
+            "score_finale": 4.99,
+            "fantamedia": 5.71,
+            "prob_titolarita": 0.9,
+            "avversario": "Lecce",
+            "casa_trasferta": "trasferta",
+            "flag": null
+          },
+          {
+            "nome": "Sucic P.",
+            "ruolo": "C",
+            "score_finale": 3.3,
+            "fantamedia": 6.96,
+            "prob_titolarita": 0.45,
+            "avversario": "Torino",
+            "casa_trasferta": "casa",
+            "flag": null
+          }
+        ]
+      },
+      {
+        "ruolo": "A",
+        "titolari": [
+          {
+            "nome": "Krstovic",
+            "ruolo": "A",
+            "score_finale": 7.03,
+            "fantamedia": 8.1,
+            "prob_titolarita": 0.9,
+            "avversario": "Genoa",
+            "casa_trasferta": "casa",
+            "flag": null
+          },
+          {
+            "nome": "Yeboah J.",
+            "ruolo": "A",
+            "score_finale": 5.34,
+            "fantamedia": 5.7,
+            "prob_titolarita": 0.9,
+            "avversario": "Cagliari",
+            "casa_trasferta": "trasferta",
+            "flag": null
+          }
+        ]
+      }
+    ],
+    "panchina": [
+      {
+        "nome": "Falcone",
+        "ruolo": "P",
+        "score_finale": 5.4,
+        "fantamedia": 5.5,
+        "prob_titolarita": 0.9,
+        "avversario": "Sassuolo",
+        "casa_trasferta": "casa",
+        "flag": null
+      },
+      {
+        "nome": "Grabara",
+        "ruolo": "P",
+        "score_finale": 0.0,
+        "fantamedia": 5.03,
+        "prob_titolarita": 0.0,
+        "avversario": "Monza",
+        "casa_trasferta": "casa",
+        "flag": "infortunato"
+      },
+      {
+        "nome": "De Winter",
+        "ruolo": "D",
+        "score_finale": 5.5,
+        "fantamedia": 6.0,
+        "prob_titolarita": 0.9,
+        "avversario": "Napoli",
+        "casa_trasferta": "trasferta",
+        "flag": null
+      },
+      {
+        "nome": "Dimarco",
+        "ruolo": "D",
+        "score_finale": 4.2,
+        "fantamedia": 6.6,
+        "prob_titolarita": 0.6,
+        "avversario": "Torino",
+        "casa_trasferta": "casa",
+        "flag": null
+      },
+      {
+        "nome": "Monterisi",
+        "ruolo": "D",
+        "score_finale": 3.15,
+        "fantamedia": 5.6,
+        "prob_titolarita": 0.55,
+        "avversario": "Udinese",
+        "casa_trasferta": "trasferta",
+        "flag": null
+      },
+      {
+        "nome": "Kelly L.",
+        "ruolo": "D",
+        "score_finale": 0.84,
+        "fantamedia": 6.0,
+        "prob_titolarita": 0.15,
+        "avversario": "Monza",
+        "casa_trasferta": "casa",
+        "flag": null
+      },
+      {
+        "nome": "Valdepenas",
+        "ruolo": "D",
+        "score_finale": 0.0,
+        "fantamedia": 6.2,
+        "prob_titolarita": 0.0,
+        "avversario": "Parma",
+        "casa_trasferta": "trasferta",
+        "flag": "infortunato"
+      },
+      {
+        "nome": "Bernardeschi",
+        "ruolo": "C",
+        "score_finale": 2.39,
+        "fantamedia": 6.78,
+        "prob_titolarita": 0.4,
+        "avversario": "Como",
+        "casa_trasferta": "trasferta",
+        "flag": null
+      },
+      {
+        "nome": "Rodriguez Je.",
+        "ruolo": "C",
+        "score_finale": 0.0,
+        "fantamedia": 5.89,
+        "prob_titolarita": 0.0,
+        "avversario": "Bologna",
+        "casa_trasferta": "casa",
+        "flag": "infortunato"
+      },
+      {
+        "nome": "Zielinski",
+        "ruolo": "C",
+        "score_finale": 0.0,
+        "fantamedia": 6.71,
+        "prob_titolarita": 0.0,
+        "avversario": "Torino",
+        "casa_trasferta": "casa",
+        "flag": "infortunato"
+      },
+      {
+        "nome": "Scamacca",
+        "ruolo": "A",
+        "score_finale": 0.91,
+        "fantamedia": 6.6,
+        "prob_titolarita": 0.15,
+        "avversario": "Genoa",
+        "casa_trasferta": "casa",
+        "flag": null
+      },
+      {
+        "nome": "Romero D.",
+        "ruolo": "A",
+        "score_finale": 0.9,
+        "fantamedia": 5.8,
+        "prob_titolarita": 0.15,
+        "avversario": "Fiorentina",
+        "casa_trasferta": "casa",
+        "flag": null
+      },
+      {
+        "nome": "Bowie",
+        "ruolo": "A",
+        "score_finale": 0.0,
+        "fantamedia": 5.8,
+        "prob_titolarita": 0.0,
+        "avversario": "Lecce",
+        "casa_trasferta": "trasferta",
+        "flag": "squalificato"
+      },
+      {
+        "nome": "Thuram",
+        "ruolo": "A",
+        "score_finale": 0.0,
+        "fantamedia": 9.3,
+        "prob_titolarita": 0.0,
+        "avversario": "Torino",
+        "casa_trasferta": "casa",
+        "flag": "infortunato"
+      }
+    ],
+    "esclusi": [
+      {
+        "nome": "Thuram",
+        "motivo": "Infortunato, non convocato."
+      },
+      {
+        "nome": "Bernardeschi",
+        "motivo": "Ballottaggio aperto per questa giornata: titolare solo al 40%."
+      },
+      {
+        "nome": "Zielinski",
+        "motivo": "Infortunato, non convocato."
+      },
+      {
+        "nome": "Dimarco",
+        "motivo": "Coperto da chi rende di più nel suo ruolo in questa giornata."
+      }
+    ]
+  },
+  "quattro_tre_tre": {
+    "modulo": "4-3-3",
+    "punteggio_atteso": 54.83,
+    "reparti": [
+      {
+        "ruolo": "P",
+        "titolari": [
+          {
+            "nome": "Vicario",
+            "ruolo": "P",
+            "score_finale": 5.41,
+            "fantamedia": 5.1,
+            "prob_titolarita": 0.9,
+            "avversario": "Monza",
+            "casa_trasferta": "casa",
+            "flag": null
+          }
+        ]
+      },
+      {
+        "ruolo": "D",
+        "titolari": [
+          {
+            "nome": "Spence",
+            "ruolo": "D",
+            "score_finale": 5.77,
+            "fantamedia": 6.0,
             "prob_titolarita": 0.9,
             "avversario": "Torino",
             "casa_trasferta": "casa",
             "flag": null
           },
+          {
+            "nome": "Pavlovic",
+            "ruolo": "D",
+            "score_finale": 5.66,
+            "fantamedia": 6.2,
+            "prob_titolarita": 0.9,
+            "avversario": "Napoli",
+            "casa_trasferta": "trasferta",
+            "flag": null
+          },
+          {
+            "nome": "Spinazzola",
+            "ruolo": "D",
+            "score_finale": 5.08,
+            "fantamedia": 6.1,
+            "prob_titolarita": 0.9,
+            "avversario": "Milan",
+            "casa_trasferta": "casa",
+            "flag": null
+          },
+          {
+            "nome": "Monterisi",
+            "ruolo": "D",
+            "score_finale": 3.15,
+            "fantamedia": 5.6,
+            "prob_titolarita": 0.55,
+            "avversario": "Udinese",
+            "casa_trasferta": "trasferta",
+            "flag": null
+          }
+        ]
+      },
+      {
+        "ruolo": "C",
+        "titolari": [
           {
             "nome": "Taylor K.",
             "ruolo": "C",
@@ -126,12 +422,12 @@
             "flag": null
           },
           {
-            "nome": "Thuram",
+            "nome": "Romero D.",
             "ruolo": "A",
-            "score_finale": 5.11,
-            "fantamedia": 9.3,
-            "prob_titolarita": 0.6,
-            "avversario": "Torino",
+            "score_finale": 0.9,
+            "fantamedia": 5.8,
+            "prob_titolarita": 0.15,
+            "avversario": "Fiorentina",
             "casa_trasferta": "casa",
             "flag": null
           }
@@ -160,33 +456,23 @@
         "flag": "infortunato"
       },
       {
-        "nome": "Spence",
+        "nome": "De Winter",
         "ruolo": "D",
-        "score_finale": 3.85,
+        "score_finale": 5.5,
         "fantamedia": 6.0,
-        "prob_titolarita": 0.6,
-        "avversario": "Torino",
-        "casa_trasferta": "casa",
-        "flag": null
-      },
-      {
-        "nome": "Pavlovic",
-        "ruolo": "D",
-        "score_finale": 3.75,
-        "fantamedia": 6.2,
-        "prob_titolarita": 0.6,
+        "prob_titolarita": 0.9,
         "avversario": "Napoli",
         "casa_trasferta": "trasferta",
         "flag": null
       },
       {
-        "nome": "Monterisi",
+        "nome": "Dimarco",
         "ruolo": "D",
-        "score_finale": 3.15,
-        "fantamedia": 5.6,
-        "prob_titolarita": 0.55,
-        "avversario": "Udinese",
-        "casa_trasferta": "trasferta",
+        "score_finale": 4.2,
+        "fantamedia": 6.6,
+        "prob_titolarita": 0.6,
+        "avversario": "Torino",
+        "casa_trasferta": "casa",
         "flag": null
       },
       {
@@ -250,298 +536,12 @@
         "flag": "infortunato"
       },
       {
-        "nome": "Scamacca",
-        "ruolo": "A",
-        "score_finale": 0.91,
-        "fantamedia": 6.6,
-        "prob_titolarita": 0.15,
-        "avversario": "Genoa",
-        "casa_trasferta": "casa",
-        "flag": null
-      },
-      {
-        "nome": "Romero D.",
-        "ruolo": "A",
-        "score_finale": 0.9,
-        "fantamedia": 5.8,
-        "prob_titolarita": 0.15,
-        "avversario": "Fiorentina",
-        "casa_trasferta": "casa",
-        "flag": null
-      },
-      {
-        "nome": "Bowie",
-        "ruolo": "A",
-        "score_finale": 0.0,
-        "fantamedia": 5.8,
-        "prob_titolarita": 0.0,
-        "avversario": "Lecce",
-        "casa_trasferta": "trasferta",
-        "flag": "squalificato"
-      }
-    ],
-    "esclusi": [
-      {
-        "nome": "Sucic P.",
-        "motivo": "Ballottaggio aperto per questa giornata: titolare solo al 45%."
-      },
-      {
-        "nome": "Bernardeschi",
-        "motivo": "Ballottaggio aperto per questa giornata: titolare solo al 40%."
-      },
-      {
-        "nome": "Scamacca",
-        "motivo": "Ballottaggio aperto per questa giornata: titolare solo al 15%."
-      },
-      {
-        "nome": "Pavlovic",
-        "motivo": "Coperto da chi rende di più nel suo ruolo in questa giornata."
-      }
-    ]
-  },
-  "quattro_tre_tre": {
-    "modulo": "4-3-3",
-    "punteggio_atteso": 60.78,
-    "reparti": [
-      {
-        "ruolo": "P",
-        "titolari": [
-          {
-            "nome": "Vicario",
-            "ruolo": "P",
-            "score_finale": 5.41,
-            "fantamedia": 5.1,
-            "prob_titolarita": 0.9,
-            "avversario": "Monza",
-            "casa_trasferta": "casa",
-            "flag": null
-          }
-        ]
-      },
-      {
-        "ruolo": "D",
-        "titolari": [
-          {
-            "nome": "Dimarco",
-            "ruolo": "D",
-            "score_finale": 6.31,
-            "fantamedia": 6.6,
-            "prob_titolarita": 0.9,
-            "avversario": "Torino",
-            "casa_trasferta": "casa",
-            "flag": null
-          },
-          {
-            "nome": "De Winter",
-            "ruolo": "D",
-            "score_finale": 5.5,
-            "fantamedia": 6.0,
-            "prob_titolarita": 0.9,
-            "avversario": "Napoli",
-            "casa_trasferta": "trasferta",
-            "flag": null
-          },
-          {
-            "nome": "Spinazzola",
-            "ruolo": "D",
-            "score_finale": 5.08,
-            "fantamedia": 6.1,
-            "prob_titolarita": 0.9,
-            "avversario": "Milan",
-            "casa_trasferta": "casa",
-            "flag": null
-          },
-          {
-            "nome": "Monterisi",
-            "ruolo": "D",
-            "score_finale": 3.15,
-            "fantamedia": 5.6,
-            "prob_titolarita": 0.55,
-            "avversario": "Udinese",
-            "casa_trasferta": "trasferta",
-            "flag": null
-          }
-        ]
-      },
-      {
+        "nome": "Zielinski",
         "ruolo": "C",
-        "titolari": [
-          {
-            "nome": "Zielinski",
-            "ruolo": "C",
-            "score_finale": 6.52,
-            "fantamedia": 6.71,
-            "prob_titolarita": 0.9,
-            "avversario": "Torino",
-            "casa_trasferta": "casa",
-            "flag": null
-          },
-          {
-            "nome": "Taylor K.",
-            "ruolo": "C",
-            "score_finale": 5.98,
-            "fantamedia": 7.26,
-            "prob_titolarita": 0.9,
-            "avversario": "Roma",
-            "casa_trasferta": "casa",
-            "flag": null
-          },
-          {
-            "nome": "McTominay",
-            "ruolo": "C",
-            "score_finale": 5.34,
-            "fantamedia": 6.37,
-            "prob_titolarita": 0.9,
-            "avversario": "Milan",
-            "casa_trasferta": "casa",
-            "flag": null
-          }
-        ]
-      },
-      {
-        "ruolo": "A",
-        "titolari": [
-          {
-            "nome": "Krstovic",
-            "ruolo": "A",
-            "score_finale": 7.03,
-            "fantamedia": 8.1,
-            "prob_titolarita": 0.9,
-            "avversario": "Genoa",
-            "casa_trasferta": "casa",
-            "flag": null
-          },
-          {
-            "nome": "Yeboah J.",
-            "ruolo": "A",
-            "score_finale": 5.34,
-            "fantamedia": 5.7,
-            "prob_titolarita": 0.9,
-            "avversario": "Cagliari",
-            "casa_trasferta": "trasferta",
-            "flag": null
-          },
-          {
-            "nome": "Thuram",
-            "ruolo": "A",
-            "score_finale": 5.11,
-            "fantamedia": 9.3,
-            "prob_titolarita": 0.6,
-            "avversario": "Torino",
-            "casa_trasferta": "casa",
-            "flag": null
-          }
-        ]
-      }
-    ],
-    "panchina": [
-      {
-        "nome": "Falcone",
-        "ruolo": "P",
-        "score_finale": 5.4,
-        "fantamedia": 5.5,
-        "prob_titolarita": 0.9,
-        "avversario": "Sassuolo",
-        "casa_trasferta": "casa",
-        "flag": null
-      },
-      {
-        "nome": "Grabara",
-        "ruolo": "P",
         "score_finale": 0.0,
-        "fantamedia": 5.03,
+        "fantamedia": 6.71,
         "prob_titolarita": 0.0,
-        "avversario": "Monza",
-        "casa_trasferta": "casa",
-        "flag": "infortunato"
-      },
-      {
-        "nome": "Spence",
-        "ruolo": "D",
-        "score_finale": 3.85,
-        "fantamedia": 6.0,
-        "prob_titolarita": 0.6,
         "avversario": "Torino",
-        "casa_trasferta": "casa",
-        "flag": null
-      },
-      {
-        "nome": "Pavlovic",
-        "ruolo": "D",
-        "score_finale": 3.75,
-        "fantamedia": 6.2,
-        "prob_titolarita": 0.6,
-        "avversario": "Napoli",
-        "casa_trasferta": "trasferta",
-        "flag": null
-      },
-      {
-        "nome": "Kelly L.",
-        "ruolo": "D",
-        "score_finale": 0.84,
-        "fantamedia": 6.0,
-        "prob_titolarita": 0.15,
-        "avversario": "Monza",
-        "casa_trasferta": "casa",
-        "flag": null
-      },
-      {
-        "nome": "Valdepenas",
-        "ruolo": "D",
-        "score_finale": 0.0,
-        "fantamedia": 6.2,
-        "prob_titolarita": 0.0,
-        "avversario": "Parma",
-        "casa_trasferta": "trasferta",
-        "flag": "infortunato"
-      },
-      {
-        "nome": "McKennie",
-        "ruolo": "C",
-        "score_finale": 5.17,
-        "fantamedia": 6.22,
-        "prob_titolarita": 0.9,
-        "avversario": "Monza",
-        "casa_trasferta": "casa",
-        "flag": null
-      },
-      {
-        "nome": "Thorstvedt",
-        "ruolo": "C",
-        "score_finale": 4.99,
-        "fantamedia": 5.71,
-        "prob_titolarita": 0.9,
-        "avversario": "Lecce",
-        "casa_trasferta": "trasferta",
-        "flag": null
-      },
-      {
-        "nome": "Sucic P.",
-        "ruolo": "C",
-        "score_finale": 3.3,
-        "fantamedia": 6.96,
-        "prob_titolarita": 0.45,
-        "avversario": "Torino",
-        "casa_trasferta": "casa",
-        "flag": null
-      },
-      {
-        "nome": "Bernardeschi",
-        "ruolo": "C",
-        "score_finale": 2.39,
-        "fantamedia": 6.78,
-        "prob_titolarita": 0.4,
-        "avversario": "Como",
-        "casa_trasferta": "trasferta",
-        "flag": null
-      },
-      {
-        "nome": "Rodriguez Je.",
-        "ruolo": "C",
-        "score_finale": 0.0,
-        "fantamedia": 5.89,
-        "prob_titolarita": 0.0,
-        "avversario": "Bologna",
         "casa_trasferta": "casa",
         "flag": "infortunato"
       },
@@ -556,16 +556,6 @@
         "flag": null
       },
       {
-        "nome": "Romero D.",
-        "ruolo": "A",
-        "score_finale": 0.9,
-        "fantamedia": 5.8,
-        "prob_titolarita": 0.15,
-        "avversario": "Fiorentina",
-        "casa_trasferta": "casa",
-        "flag": null
-      },
-      {
         "nome": "Bowie",
         "ruolo": "A",
         "score_finale": 0.0,
@@ -574,9 +564,23 @@
         "avversario": "Lecce",
         "casa_trasferta": "trasferta",
         "flag": "squalificato"
+      },
+      {
+        "nome": "Thuram",
+        "ruolo": "A",
+        "score_finale": 0.0,
+        "fantamedia": 9.3,
+        "prob_titolarita": 0.0,
+        "avversario": "Torino",
+        "casa_trasferta": "casa",
+        "flag": "infortunato"
       }
     ],
     "esclusi": [
+      {
+        "nome": "Thuram",
+        "motivo": "Infortunato, non convocato."
+      },
       {
         "nome": "Sucic P.",
         "motivo": "Ballottaggio aperto per questa giornata: titolare solo al 45%."
@@ -586,15 +590,11 @@
         "motivo": "Ballottaggio aperto per questa giornata: titolare solo al 40%."
       },
       {
-        "nome": "Scamacca",
-        "motivo": "Ballottaggio aperto per questa giornata: titolare solo al 15%."
-      },
-      {
-        "nome": "McKennie",
-        "motivo": "Coperto da chi rende di più nel suo ruolo in questa giornata."
+        "nome": "Zielinski",
+        "motivo": "Infortunato, non convocato."
       }
     ]
   },
   "quattro_tre_tre_motivo": null,
-  "differenza_punteggio_atteso": 2.01
+  "differenza_punteggio_atteso": 4.24
 }
